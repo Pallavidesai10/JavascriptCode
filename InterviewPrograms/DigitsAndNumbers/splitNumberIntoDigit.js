@@ -1,0 +1,18 @@
+
+
+//input= 234
+//output= 2,3,4
+let output = '';
+let n = 234;
+while (n % 10 > 10) {
+    
+    dig = n % 10;
+    n = n / 10;
+    output = output + dig;
+    // let twodig = n%10;
+    // n=n/10;
+    // let thireedig = n%10;
+    // n=n/10;
+}
+console.log(output);
+// console.log(`${thireedig},${twodig},${onedig}`);
