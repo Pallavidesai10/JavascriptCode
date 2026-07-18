@@ -31,4 +31,14 @@ return trainerName;
 let name = getTrainerName();
 console.log(name);
 console.log(getTrainerName());
+
+
+
+let world = function () {
+   console.log('hello world');
+   return 100;
+};
+console.log(world()); // hello world, then 100
+let t1 = world();
+console.log(t1); // hello world, then 100
  

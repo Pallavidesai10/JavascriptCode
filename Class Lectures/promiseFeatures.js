@@ -5,6 +5,9 @@ let p2= Promise.reject('Task failed');
 p1.then((result)=> console.log(result));
 p2.catch((error)=> console.log(error));
 
+// p1.then((result)=> console.log(result));
+// p1.catch((error)=> console.log(error));
+
 //promise.all()- runs multiple promises in parrallel mode and waits until all of them gets succeed.
 
 let t1= Promise.resolve('task 1 done');
@@ -20,6 +23,12 @@ let p11= new Promise((resolve, reject)=> {
     setTimeout(() => {
         resolve('display logo on the page');
     }, 2000);
+});
+
+let p17= new Promise((resolve, reject)=>{
+    setTimeout(()=>{
+        console.log('done');
+    },2000);
 });
 
 
