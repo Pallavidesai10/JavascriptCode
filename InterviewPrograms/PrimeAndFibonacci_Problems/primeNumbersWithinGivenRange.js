@@ -20,14 +20,14 @@ function isprimeNum(num){
 
 const primeNum=[];
 function primeNumWithinRange(start, end){
-    for(i=start; i<end; i++){
+    for(i=start; i<=end; i++){
         if(isprimeNum(i)){
             primeNum.push(i)
         }
     }
 
-    console.log(primeNum);
+    return primeNum;
 
 }
 
-primeNumWithinRange(2, 20)
+console.log(primeNumWithinRange(2, 20));

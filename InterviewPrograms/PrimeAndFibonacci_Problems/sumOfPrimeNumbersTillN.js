@@ -21,7 +21,7 @@ function isPrimeNum(num){
 
 
 let sumOfPrimeNum=0;
-function primeNumbers(number){
+function primeNumbersSum(number){
     for(let i=2; i<=number; i++){
         if(isPrimeNum(i)){
            sumOfPrimeNum= sumOfPrimeNum+i
@@ -30,8 +30,8 @@ function primeNumbers(number){
        
 
     }
-     console.log(sumOfPrimeNum);
+    return sumOfPrimeNum;
     
 }
 
-primeNumbers(20);
+console.log(primeNumbersSum(20));

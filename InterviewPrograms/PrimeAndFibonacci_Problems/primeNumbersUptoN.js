@@ -34,4 +34,4 @@ function primeNumbers(number){
     return prime;
 }
 
-console.log(primeNumbers(20));
+console.log(primeNumbers(6));

@@ -18,3 +18,25 @@ for(i=1;i<=num5;i++){
 };
 
 
+
+function evenAndPerfectSquare(num){
+
+    let square=0;
+    for(let i=1; i<=num; i++){
+        square= i**2;
+
+        if(square%2===0 && square<num){
+           console.log(square);
+
+        }
+
+
+    }
+
+    
+
+};
+
+console.log(evenAndPerfectSquare(20));
+
+

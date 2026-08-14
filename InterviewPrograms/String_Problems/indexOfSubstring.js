@@ -24,4 +24,4 @@ function indexOfSubstr(str, substr){
 
 };
 
-console.log(indexOfSubstr('str', 'r'));
+console.log(indexOfSubstr('str', 't'));

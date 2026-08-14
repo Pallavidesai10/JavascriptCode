@@ -49,7 +49,7 @@ function checkVowel(char){
     return chType;
 };
 
-console.log(checkVowel('8'));
+console.log(checkVowel('b'));
 
 
 
@@ -92,21 +92,14 @@ function findVowels(str){
     for(let i=0; i<=arr.length-1; i++){
         let substr= arr[i];
          for(let j=0; j<=substr.length-1; j++){
-        if('aeiou'.includes(substr[j]) && str !=''){
+        if('aeiou'.includes(substr[j])){
             vowel= vowel+substr[j]; 
         }
-        
-    
     }
     vowel= vowel + ' ';
-
-
     }
-    console.log(vowel)
-
-   
+    return vowel;
     
 }
 
-findVowels('pallavi desai');
-
+console.log(findVowels('pallavi desai'));

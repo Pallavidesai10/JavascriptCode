@@ -47,4 +47,4 @@ function sString(str, substr){
 
 }
 
-console.log(sString('substr', 'suubstr'));
+console.log(sString('substr9', 'substr'));
