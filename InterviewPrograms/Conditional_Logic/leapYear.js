@@ -44,5 +44,5 @@ function isLeapYear(yr){
     return 'Not a leap year'
 }
 
-console.log(isLeapYear(2021));
+console.log(isLeapYear(2020));
 

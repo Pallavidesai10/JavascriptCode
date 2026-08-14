@@ -6,7 +6,7 @@ let output = '';
 let n = 234;
 while (n % 10 > 10) {
     
-    dig = n % 10;
+    let dig = n % 10;
     n = n / 10;
     output = output + dig;
     // let twodig = n%10;

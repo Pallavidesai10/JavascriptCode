@@ -16,4 +16,4 @@ export function isPrimeNum(num){
     return true;
 }
 
-console.log(isPrimeNum(19));
+console.log(isPrimeNum(47));

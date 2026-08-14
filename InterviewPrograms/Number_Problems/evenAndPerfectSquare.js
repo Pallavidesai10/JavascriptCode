@@ -4,7 +4,7 @@
 //input= 1-20
 //output= 4 16
 
-let num5= 10;
+let num5= 20;
 
 let sqr=0;
 

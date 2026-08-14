@@ -17,7 +17,7 @@ let number= '';
 
 for(let i=1; i<=5;i++){
     number= number+i;
-    //number= number+' ';
+    number= number+' ';
     
 }
 console.log(number);

@@ -11,8 +11,22 @@ function countFrequency(str){
     return frequency;
 };
 
-console.log(countFrequency('banana'));
+console.log(countFrequency('abcdABCDabcd'));
 
+
+let freq= {};
+function findFrequency(str){
+for(i=0; i<str.length; i++){
+let char= str[i];
+
+freq[char]= (freq[char]||0)+1;
+
+}
+ return freq;
+
+}
+
+console.log(findFrequency('abcdABCDabcd'));
 
 
 let freq={};
@@ -34,3 +48,42 @@ function maxCharCount(str){
 };
 
 console.log(maxCharCount('banana'));
+
+
+
+function countFreq(str){
+    let freq={};
+    for(let i=0; i<str.length; i++){
+        freq[str[i]]=(freq[str[i]] || 0)+1;
+
+    }
+
+    return freq;
+}
+
+console.log(countFreq('banana'));
+
+
+
+
+let freq= {};
+let maximumChar= ''
+let maxCharacterCount= 0;
+
+function MaxCharacterCount(str){
+    for(let i= 0; i<str.length; i++){
+        let char= str[i];
+        freq[char]= (freq[char]||0) +1;
+
+        if(maxCharacterCount<freq[char]);
+        maximumChar= char;
+        maxCharacterCount= freq[char];
+    }
+
+    console.log(`${maximumChar} = ${maxCharacterCount}`);
+
+
+
+}
+
+MaxCharacterCount('banana');

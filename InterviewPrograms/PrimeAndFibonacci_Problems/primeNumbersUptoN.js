@@ -16,18 +16,22 @@ function isPrimeNum(num){
     return true;
 }
 
-console.log(isPrimeNum(19));
+//console.log(isPrimeNum(20));
 
-
+let prime=[];
 
 function primeNumbers(number){
     for(let i=2; i<=number; i++){
         if(isPrimeNum(i)){
-           console.log(i);
+            prime.push(i);
+           //console.log(i);
+
+           
         }
         
 
     }
+    return prime;
 }
 
-primeNumbers(20);
+console.log(primeNumbers(20));

@@ -1,6 +1,7 @@
 
-
+//non repeating char
 let freq= {};
+let res=''
 function nonRepeatingChar(str){
     for(i=0; i<=str.length-1; i++){
 
@@ -9,12 +10,34 @@ function nonRepeatingChar(str){
 
     for(i=0; i<=str.length-1;i++){
         if(freq[str[i]]===1){
-        return str[i];
+         res=res+str[i];
         }
     }
 
-    return null;   
+    return res;   
 
 }
 
-console.log(nonRepeatingChar('aaaja'));
+console.log(nonRepeatingChar('agaja'));
+
+
+let frequency={};
+
+function firstNonRepeatingChar(str1){
+    for(let i=0; i<str1.length; i++){
+        let char= str1[i];
+        frequency[char]= (frequency[char]||0)+1;
+
+    }
+
+    for(let j=0; j<str1.length;j++){
+        if(frequency[str1[j]]===1){
+          return str1[j];
+
+        }
+    }
+    
+
+}
+
+console.log(firstNonRepeatingChar('str1'));
