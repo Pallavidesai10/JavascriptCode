@@ -91,12 +91,12 @@ function findVowels(str){
     arr= str.split(' ');
     for(let i=0; i<=arr.length-1; i++){
         let substr= arr[i];
-         for(let j=0; j<=substr.length-1; j++){
-        if('aeiou'.includes(substr[j])){
+        for(let j=0; j<=substr.length-1; j++){
+            if('aeiou'.includes(substr[j])){
             vowel= vowel+substr[j]; 
+            }
         }
-    }
-    vowel= vowel + ' ';
+        vowel= vowel + ' ';
     }
     return vowel;
     

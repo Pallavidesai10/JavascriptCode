@@ -9,7 +9,7 @@ function isFibonacci(num){
         //return true;
 }
 
-console.log(isFibonacci(4));
+console.log(isFibonacci(3));
 
 
 

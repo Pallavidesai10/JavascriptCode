@@ -10,12 +10,11 @@ function allNonRepeatingChar(str){
 
     for(i=0; i<=str.length-1;i++){
         if(freq[str[i]]===1){
-         res=res+str[i];
+          res=res+str[i];
         }
     }
 
     return res;   
-
 }
 
 console.log(allNonRepeatingChar('agaja'));

@@ -1,9 +1,18 @@
 
-function removeDuplicates(arr){
-    arr.filter((el, index)=>{
-        return arr.indexOf(el)===index;
-    })
+
+function RemoveDuplicatesFromArray(arr){
+    let uniqueNumber=[];
+
+    for(let i of arr){
+        if(!uniqueNumber.includes(i)){
+            uniqueNumber.push(i);
+
+        }
+
+    }
+
+    return uniqueNumber;
 
 };
 
-console.log(removeDuplicates([1,2,2,3,3,4,4,5,5]));
+console.log(RemoveDuplicatesFromArray([1,2,2,4,4,5,5]));

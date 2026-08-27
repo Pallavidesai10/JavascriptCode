@@ -1,7 +1,6 @@
 
 
 let frequency={};
-
 function countFrequency(str){
     for(let i=0; i<=str.length-1; i++){
         frequency[str[i]]= (frequency[str[i]]|| 0)+1;

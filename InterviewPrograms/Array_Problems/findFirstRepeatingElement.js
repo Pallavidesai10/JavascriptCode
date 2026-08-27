@@ -16,4 +16,4 @@ function firstRepeatingElement(arr) {
 
 };
 
-console.log(firstRepeatingElement([100, 2, 4, 2, 4, 6, 2, 5, 2 ,3]));
+console.log(firstRepeatingElement([100, 2, 4, 5, 10, 6, 7, 0, 8 ,3]));
