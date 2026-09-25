@@ -12,6 +12,23 @@ function countFrequency(str){
 
 console.log(countFrequency('abcdABCDabcd'));
 
+//remove spaces from str
+
+let frequency = {};
+
+function countFrequency(str) {
+    for (let i = 0; i <= str.length - 1; i++) {
+        // Skip spaces
+        if (str[i] !== ' ') {
+            frequency[str[i]] = (frequency[str[i]] || 0) + 1;
+        }
+    }
+
+    return frequency;
+}
+
+console.log(countFrequency('abcdAB CDabcd'));
+
 
 let freq= {};
 function findFrequency(str){

@@ -25,6 +25,30 @@ while(position<arr.length){
 console.log(rotateArrayByKsteps([1,2,3,4,5,6,7], 3));
 
 
+
+function rotateArrayByGivenSteps(arr, steps){
+    let nArray=[];
+    let n= arr.length;
+    for(let i=n-steps; i<arr.length;i++){
+        nArray.push(arr[i]);
+
+    }
+
+    let j=0;
+    while(nArray.length<arr.length){
+        nArray.push(arr[j])
+        j++
+    }
+
+    return nArray;
+
+}
+
+console.log(rotateArrayByGivenSteps([1,2,3,4,5,6,7], 3));
+
+
+
+
 //o/p= 7, 6, 5, 1,2, 3, 4
 
 function rotateArrayByMsteps(arr, m){

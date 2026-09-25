@@ -12,5 +12,5 @@ function findDuplicates(val){
     console.log(arr);
 }
 
-findDuplicates([2, 4,2,5,4,8,8,8,7]);
+findDuplicates('abcabcd');
 

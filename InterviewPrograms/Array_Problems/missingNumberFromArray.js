@@ -8,7 +8,7 @@ function missingNumberFromArray(arr){
         actualSum= e+actualSum;
     }
 
-    return (expectedSum-actualSum)
+    return (expectedSum-actualSum);
     
 
 };

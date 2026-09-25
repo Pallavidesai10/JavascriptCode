@@ -8,8 +8,8 @@ function isArrayAscending(arr){
 
     return true;
 };
-
 console.log(isArrayAscending([4,3,2,1]));
+
 
 function isArrayDescending(ar){
     for(i=1; i<ar.length; i++){
@@ -20,7 +20,6 @@ function isArrayDescending(ar){
 
     return true;
 };
-
 console.log(isArrayDescending([4,3,2,1]));
 
 

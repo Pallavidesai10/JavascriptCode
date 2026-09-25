@@ -11,3 +11,18 @@ function fibonacci(no){
 }
 
 console.log(fibonacci(10));
+
+
+
+function fibb(no){
+    let arr=[0,1];
+
+    for(i=2; i<no;i++){
+        arr.push(arr[i-1]+arr[i-2]);
+
+    }
+
+    return arr;
+}
+
+console.log(fibb(10));

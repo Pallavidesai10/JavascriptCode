@@ -18,20 +18,35 @@ function RemoveDuplicatesFromArray(arr){
 console.log(RemoveDuplicatesFromArray([1,2,2,4,4,5,5]));
 
 
+//with simple loop only
 
-//swap values of variables without using third variable
+function removeDuplicatesWithSimpleLoop(ar){
+    let uniqueArray=[];
+    let uniqueCount=0;
 
-//1. with tuple-
-let a = 100;
-let b = 200;
+    for(let i=0; i<ar.length; i++){
+        let isDuplicate=false;
 
-//[a,b] = [b,a]
-console.log(a,b);
+        for(let j=0; j<uniqueCount; j++){
+            if(ar[i]===uniqueArray[j]){
+                isDuplicate=true;
+                break;
+            }
 
-//2. with addition substraction logic
+        }
 
-a= a+b;
-b=a-b;
-a=a-b;
+        if(!isDuplicate){
+            uniqueArray[uniqueCount]= ar[i];
+            uniqueCount++
 
-console.log(a,b);
+        }
+
+
+    }
+
+    return uniqueArray;
+
+}
+
+console.log(removeDuplicatesWithSimpleLoop([1,2,2,4,4,5,5]));
+

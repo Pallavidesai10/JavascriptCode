@@ -74,8 +74,8 @@ function reverseString(str) {
  console.log(reverseString('Ramchandra'));  
 
 
-let str = "hello";
-let reversed = str.split("").reverse().join("");
+let strr = "hello";
+let reversed = strr.split("").reverse().join("");
 console.log(reversed);
 
 
